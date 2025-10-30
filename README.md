@@ -40,4 +40,4 @@ Retail-Analysis-Assignment/
 5. Repeat customers have 20% higher order value.
 
 ## 🧾 Author
-Prepared by: *Data Analyst Intern Candidate*
+Prepared by: *Harish M*
